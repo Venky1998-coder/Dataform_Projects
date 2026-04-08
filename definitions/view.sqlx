@@ -1,0 +1,11 @@
+config {
+  type: "table",
+  columns: {
+    id: "Unique identifier",
+    created_at: "Creation timestamp"
+  }
+}
+
+SELECT
+  GENERATE_UUID() AS id,
+  CURRENT_TIMESTAMP() AS created_at
